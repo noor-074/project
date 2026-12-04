@@ -25,33 +25,35 @@ int main()
     }
 
     Appliance appliances[count];
+    Appliance* ptr = appliances;
+
     cout << endl;
     cout << "--- Enter Appliance Details ---" << endl;
     for (int i = 0; i < count; i++) {
         cout << "\nAppliance #" << (i + 1) << endl;
         cout << "Name: ";
-        cin >> appliances[i].name;
+        cin >> (ptr + i)->name;
         cout << "Power rating in Watts (e.g., 1500 for AC): ";
-        do{
-        cin >> appliances[i].wattage;
-        if(appliances[i].wattage <= 0) {
-        cout << "Invalid wattage. Please enter a positive value: ";
-        }
-        } while(appliances[i].wattage <= 0);
+        do {
+            cin >> (ptr + i)->wattage;
+            if ((ptr + i)->wattage <= 0) {
+                cout << "Invalid wattage. Please enter a positive value: ";
+            }
+        } while ((ptr + i)->wattage <= 0);
         cout << "Daily usage off-peak hours (between 10pm to 6pm): ";
-    do{
-        cin >> appliances[i].offpeakhours;
-       if(appliances[i].offpeakhours < 0 || appliances[i].offpeakhours > 20) {    
-        cout << "Invalid off-peak hours. Please enter a value between 0 and 20: ";
-    }
-        } while(appliances[i].offpeakhours < 0 || appliances[i].offpeakhours > 20);
+        do {
+            cin >> (ptr + i)->offpeakhours;
+            if ((ptr + i)->offpeakhours < 0 || (ptr + i)->offpeakhours > 20) {
+                cout << "Invalid off-peak hours. Please enter a value between 0 and 20: ";
+            }
+        } while ((ptr + i)->offpeakhours < 0 || (ptr + i)->offpeakhours > 20);
         cout << "Daily usage peak hours (between 6pm to 10pm): ";
-        do{
-        cin >> appliances[i].peakhours;
-        if(appliances[i].peakhours < 0 || appliances[i].peakhours > 4) {
-        cout << "Invalid peak hours. Please enter a value between 0 and 4: ";
-        }
-        } while(appliances[i].peakhours < 0 || appliances[i].peakhours > 4);
-    
+        do {
+            cin >> (ptr + i)->peakhours;
+            if ((ptr + i)->peakhours < 0 || (ptr + i)->peakhours > 4) {
+                cout << "Invalid peak hours. Please enter a value between 0 and 4: ";
+            }
+        } while ((ptr + i)->peakhours < 0 || (ptr + i)->peakhours > 4);
+    }
 return 0;
 }
