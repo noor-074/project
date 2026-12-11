@@ -1,7 +1,16 @@
-===========================================================
-Appliance         Wattage     Daily kWh    Monthly Cost
-===========================================================
-Inverter AC       1500.00     12.00        5175.00
-Ceiling Fan       75.00       1.05         461.25
-===========================================================
-Total Monthly Cost: 5636.25 PKR
+=====================================================================
+Appliance         Wattage     Daily Hours  Daily kWh    Monthly Cost   
+=====================================================================
+Air conditionar   1500.00     8.00         12.00        5175.00        
+Freezer           1200.00     11.00        13.20        5760.00        
+Television        2000.00     5.00         10.00        3750.00        
+=====================================================================
+Total Monthly Cost: 14685.00 PKR
+Warning: High monthly electricity bill. Consider energy-saving measures.
+=====================================================================
+Suggestions for energy saving: 
+1. Use energy-efficient appliances.
+2. Shift usage of high-wattage appliances to off-peak hours.
+3. Reduce daily runtime of appliances where possible.
+4. Unplug appliances when not in use to avoid standby power consumption.
+5. Consider using renewable energy sources.
