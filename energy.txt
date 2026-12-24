@@ -1,16 +1,14 @@
-=====================================================================
-Appliance         Wattage     Daily Hours  Daily kWh    Monthly Cost   
-=====================================================================
-Air conditionar   1500.00     8.00         12.00        5175.00        
-Freezer           1200.00     11.00        13.20        5760.00        
-Television        2000.00     5.00         10.00        3750.00        
-=====================================================================
-Total Monthly Cost: 14685.00 PKR
-Warning: High monthly electricity bill. Consider energy-saving measures.
-=====================================================================
-Suggestions for energy saving: 
-1. Use energy-efficient appliances.
-2. Shift usage of high-wattage appliances to off-peak hours.
-3. Reduce daily runtime of appliances where possible.
-4. Unplug appliances when not in use to avoid standby power consumption.
-5. Consider using renewable energy sources.
+Smart Household Energy Load & Peak-Hour Report
+================================================================================
+Active Rates -> Off-Peak: 12.50 PKR/kWh | Peak: 20.00 PKR/kWh
+
+Appliance           Wattage(W)  Off-Peak(h)   Peak(h)   Daily kWh   Monthly Cost(PKR)
+--------------------------------------------------------------------------------
+Ceiling Fan         75.00       10.00         2.00      0.90        371.25
+LED Bulb            12.00       6.00          4.00      0.12        55.80
+Refrigerator        150.00      20.00         4.00      3.60        1485.00
+Split AC            1500.00     4.00          2.00      9.00        4050.00
+Ac                  1500.00     5.00          4.00      13.50       6412.50
+--------------------------------------------------------------------------------
+Total Estimated Monthly Bill: 12374.55 PKR
+[WARNING] High electricity bill detected (> 10,000 PKR)!
