@@ -1,0 +1,10 @@
+Ceiling Fan
+75 10 2
+LED Bulb
+12 6 4
+Refrigerator
+150 20 4
+Split AC
+1500 4 2
+acc
+1500 5 2
